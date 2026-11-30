@@ -8,85 +8,140 @@
     <link rel="stylesheet" href="../estilos.css">
 </head>
 
-<body>
+<body class="expediente">
     <header class="cabecera-expediente">
-        <span class="sello-expediente">En revisión</span>
         <h1>Expediente de excusas</h1>
-        <p>Dos versiones por comprobar</p>
     </header>
 
     <main class="expedientes">
         <article id="caso-entrega">
-            <section class="descripcion-caso">
-                <h2>Caso 01 · Yo juraría que lo había subido</h2>
+            <section class="error">
+                <h2>Caso 01 · Si el PDF ya estaba adjunto</h2>
 
-                <figure class="evidencia foto-caso">
-                    <img src="../img/entrega-borrador.png" alt="Pantalla de una tarea adjunta que sigue en borrador">
-                    <figcaption>La entrega todavía aparecía como borrador.</figcaption>
-                </figure>
+                <img class="foto-caso" src="../img/entrega-borrador.png" width="1536" height="1024"
+                    alt="Portátil con la página de entrega abierta">
 
-                <h3>¿Qué pasó?</h3>
+                <h3>Descripción del incidente</h3>
                 <p>El alumno había terminado el trabajo y adjuntado el PDF.
                     Cuando la profesora revisó la entrega, vio que seguía en borrador.</p>
             </section>
 
-            <section class="detalles-caso">
-                <div>
-                    <h3>Indicios encontrados</h3>
-                    <ul>
-                        <li>El PDF estaba adjunto.</li>
-                        <li>El estado de la entrega era «Borrador».</li>
-                    </ul>
-                </div>
-                <div>
-                    <h3>Lo que dijo el alumno</h3>
-                    <p>«Vi el nombre del archivo en la pantalla y pensé que con eso ya estaba entregado.»</p>
+            <section>
+                <h3>Indicios encontrados</h3>
+                <ul>
+                    <li>El PDF estaba adjunto.</li>
+                    <li>El estado de la entrega era «Borrador».</li>
+                </ul>
+            </section>
+
+            <section>
+                <h3>Lo que dijo el alumno</h3>
+                <p>«Vi el nombre del archivo en la pantalla y pensé que con eso ya estaba entregado.»</p>
+            </section>
+
+            <section class="evidencias">
+                <h3>Evidencias del caso</h3>
+                <p>La página de entrega y dos detalles de la misma foto.</p>
+
+                <div class="grid-evidencias">
+                    <figure class="evidencia">
+                        <img src="../img/entrega-borrador.png" width="1536" height="1024"
+                            alt="Página de entrega abierta en un portátil, con Tarea.pdf adjunto">
+                        <figcaption>01 · El archivo Tarea.pdf aparece en la entrega.</figcaption>
+                    </figure>
+
+                    <figure class="evidencia">
+                        <div class="detalle-foto detalle-borrador">
+                            <img src="../img/entrega-borrador.png" width="1536" height="1024"
+                                alt="Detalle de la etiqueta naranja que dice Borrador">
+                        </div>
+                        <figcaption>02 · La tarea sigue marcada como borrador.</figcaption>
+                    </figure>
+
+                    <figure class="evidencia">
+                        <div class="detalle-foto detalle-enviar">
+                            <img src="../img/entrega-borrador.png" width="1536" height="1024"
+                                alt="Detalle del botón azul Enviar">
+                        </div>
+                        <figcaption>03 · Todavía aparece el botón «Enviar».</figcaption>
+                    </figure>
                 </div>
             </section>
 
             <section>
-                <h3>¿Cuela la excusa?</h3>
-                <p>A medias. El trabajo estaba hecho, pero faltaba pulsar «Enviar».</p>
+                <h3>Veredicto provisional</h3>
+                <p>¿Cuela la excusa? <span class="nivel-credibilidad">A medias</span></p>
+                <p>El trabajo estaba hecho, pero faltaba pulsar «Enviar».</p>
             </section>
         </article>
 
         <article id="caso-ordenador">
-            <section class="descripcion-caso">
-                <h2>Caso 02 · En mi ordenador sí funcionaba</h2>
+            <section class="error">
+                <h2>Caso 02 · La última vez que lo probé iba bien</h2>
 
-                <figure class="evidencia foto-caso">
-                    <img src="../img/ordenador-sin-tocar.png"
-                        alt="Portátil cerrado y cubierto de polvo, con el cargador desconectado">
-                    <figcaption>El portátil estaba cerrado y el cargador, desconectado.</figcaption>
-                </figure>
+                <img class="foto-caso" src="../img/ordenador-sin-tocar.png" width="1536" height="1024"
+                    alt="Portátil cerrado sobre un escritorio">
 
-                <h3>¿Qué pasó?</h3>
+                <h3>Descripción del incidente</h3>
                 <p>El alumno aseguró que el trabajo funcionaba en su portátil.
                     Cuando le pidieron que lo probara, admitió que llevaba días sin abrirlo.</p>
             </section>
 
-            <section class="detalles-caso">
-                <div>
-                    <h3>Indicios encontrados</h3>
-                    <ul>
-                        <li>El alumno no pudo enseñar la versión final.</li>
-                        <li>Admitió que no había probado el trabajo antes de entregarlo.</li>
-                    </ul>
-                </div>
-                <div>
-                    <h3>Lo que dijo el alumno</h3>
-                    <p>«La última vez que lo abrí funcionaba. Lo que no recuerdo es cuándo fue.»</p>
+            <section>
+                <h3>Indicios encontrados</h3>
+                <ul>
+                    <li>El alumno no pudo enseñar la versión final.</li>
+                    <li>Admitió que no había probado el trabajo antes de entregarlo.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h3>Lo que dijo el alumno</h3>
+                <p>«La última vez que lo abrí funcionaba. Lo que no recuerdo es cuándo fue.»</p>
+            </section>
+
+            <section class="evidencias">
+                <h3>Evidencias del caso</h3>
+                <p>La foto del portátil y dos detalles del escritorio.</p>
+
+                <div class="grid-evidencias">
+                    <figure class="evidencia">
+                        <img src="../img/ordenador-sin-tocar.png" width="1536" height="1024"
+                            alt="Portátil cerrado al lado de un cuaderno azul">
+                        <figcaption>01 · Así estaba el portátil en el escritorio.</figcaption>
+                    </figure>
+
+                    <figure class="evidencia">
+                        <div class="detalle-foto detalle-polvo">
+                            <img src="../img/ordenador-sin-tocar.png" width="1536" height="1024"
+                                alt="Detalle del polvo acumulado sobre la tapa">
+                        </div>
+                        <figcaption>02 · Se ve el polvo sobre la tapa.</figcaption>
+                    </figure>
+
+                    <figure class="evidencia">
+                        <div class="detalle-foto detalle-cargador">
+                            <img src="../img/ordenador-sin-tocar.png" width="1536" height="1024"
+                                alt="Detalle de la clavija del cargador suelta sobre la mesa">
+                        </div>
+                        <figcaption>03 · El cargador estaba desconectado.</figcaption>
+                    </figure>
                 </div>
             </section>
 
             <section>
-                <h3>¿Cuela la excusa?</h3>
-                <p>Poco. Se acordaba de una prueba anterior y le faltaba comprobar la versión final.</p>
+                <h3>Veredicto provisional</h3>
+                <p>¿Cuela la excusa? <span class="nivel-credibilidad">Poco</span></p>
+                <p>La última prueba era de una versión anterior.</p>
             </section>
         </article>
 
-        <p><a href="../index.html#archivo">← Volver al archivo de excusas</a></p>
+        <p class="volver"><a href="../index.html#archivo">← Volver al archivo de excusas</a></p>
     </main>
+
+    <footer>
+        <p>Expediente de excusas</p>
+    </footer>
 </body>
 
 </html>

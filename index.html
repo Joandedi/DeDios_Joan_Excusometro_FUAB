@@ -4,8 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Sistema experimental para analizar excusas académicas de dudosa credibilidad">
-    <meta name="keywords" content="excusas, estudiantes, detector, excusómetro">
+    <meta name="description" content="Tres excusas de clase y lo que pasó en cada una.">
     <title>Excusómetro</title>
     <link rel="stylesheet" href="estilos.css">
 </head>
@@ -13,13 +12,13 @@
 <body>
 
     <header>
-        <p>INSTITUTO DE ANÁLISIS DE EXCUSAS ACADÉMICAS</p>
+        <p>Excusas de clase</p>
         <h1>EXCUSÓMETRO</h1>
         <p>Profe, no he podido entregarlo porque...</p>
     </header>
 
     <nav>
-        <a href="#que-hacemos">Qué hacemos?</a>
+        <a href="#que-hacemos">¿Qué hacemos?</a>
         <a href="#archivo">Archivo</a>
         <a href="#protocolo">Protocolo</a>
         <a href="#registro">Cuenta tu excusa</a>
@@ -48,27 +47,19 @@
             </p>
 
             <article class="excusa">
-                <h3>Yo juraría que lo había subido</h3>
-                <p>El archivo estaba mal enviado </p>
+                <h3>Si el PDF ya estaba adjunto</h3>
+                <p>Adjuntó el PDF, pero dejó la entrega en borrador.</p>
                 <a href="paginas/expediente.html#caso-entrega">Ver expediente</a>
             </article>
             <article class="excusa">
-                <h3>En mi ordenador sí funcionaba</h3>
-                <p>No ha tocado el ordenador en todo el periodo de entrega</p>
+                <h3>La última vez que lo probé iba bien</h3>
+                <p>Lo había probado días antes de entregar. La versión final se quedó sin probar.</p>
                 <a href="paginas/expediente.html#caso-ordenador">Ver expediente</a>
             </article>
             <article class="excusa">
-                <h3>Github no me funcionaba</h3>
-                <p>Realmente ni lo ha abierto para intentar entregarlo </p>
+                <h3>No pude entrar en GitHub</h3>
+                <p>Dijo que GitHub fallaba, pero ni siquiera había abierto la página.</p>
             </article>
-
-            <!-- <ul>
-                <li>“Yo juraría que lo había subido.”</li>
-                <li>“En mi ordenador sí funcionaba.”</li>
-                <li>“Github no me funcionaba.”</li>
-                <li>“Pensaba que era para la semana que viene.”</li>
-                <li>“Lo tenía hecho, pero no encuentro el archivo.”</li>
-            </ul> -->
         </section>
 
         <section id="protocolo">
@@ -89,7 +80,7 @@
         <section id="registro">
 
             <h2>Cuenta tu excusa</h2>
-            <p>Inventa una excusa de clase y cuéntanos cómo acabó. Usa un alias.</p>
+            <p>Inventa una excusa de clase y cuenta cómo acabó. Para hacer la prueba, pon un alias y un correo inventado.</p>
 
             <form class="form-excusa" action="paginas/recibida.html" method="get">
                 <div class="campo">
@@ -98,11 +89,20 @@
                 </div>
 
                 <div class="campo">
+                    <label for="email">Correo ficticio</label>
+                    <input type="email" id="email" name="email" placeholder="alias@example.com" required>
+                </div>
+                <div class="campo">
+                    <label for="fecha">Fecha del incidente</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+                <div class="campo">
                     <label for="motivo">¿Qué pasó?</label>
                     <select id="motivo" name="motivo" required>
                         <option value="">Elige un motivo</option>
-                        <option value="olvido">Me lo dejé en casa</option>
-                        <option value="fecha">Me equivoqué de día</option>
+                        <option value="entrega">Se quedó en borrador</option>
+                        <option value="prueba">Me faltó probarlo</option>
+                        <option value="github">Me lié con GitHub</option>
                         <option value="otro">Pasó otra cosa</option>
                     </select>
                 </div>
@@ -122,7 +122,7 @@
                     <textarea id="historia" name="historia" rows="5" minlength="20" maxlength="500" required></textarea>
                 </div>
 
-                <div class="campo">
+                <div class="campo campo-check">
                     <label>
                         <input type="checkbox" name="ficcion" value="si" required>
                         Confirmo que la historia es inventada.
@@ -135,21 +135,29 @@
 
         <section id="estado">
             <h2>Estado del sistema</h2>
-
-            <p>
-                OPERATIVO ✅
-            </p>
-
-            <p>
-                Credibilidad de las excusas: 0,2/10
-            </p>
+            <div class="panel-estado">
+                <div class="dato-estado">
+                    <span class="etiqueta">Sistema</span>
+                    <span class="valor">Operativo</span>
+                </div>
+                <div class="dato-estado">
+                    <span class="etiqueta">Credibilidad media</span>
+                    <span class="valor">0,2/10</span>
+                </div>
+                <div class="dato-estado">
+                    <span class="etiqueta">Expedientes abiertos</span>
+                    <span class="valor">2</span>
+                </div>
+            </div>
         </section>
 
     </main>
 
     <footer>
-        <p>Excusómetro · Instituto de Análisis de Excusas Académicas</p>
+        <p>Excusómetro · Excusas bajo sospecha desde 2026.</p>
+        <a href="https://github.com/Joandedi/DeDios_Joan_Excusometro_FUAB" target="_blank" rel="noopener">Repositorio del Proyecto</a>
     </footer>
+    <div class="aviso-sistema">Sistema operativo</div>
 
 </body>
 
