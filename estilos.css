@@ -37,13 +37,13 @@ nav {
     gap: 1rem;
 }
 
-nav a{
+nav a {
     color: #000000;
     font-weight: 700;
     text-decoration: none;
 }
 
-nav a:hover{
+nav a:hover {
     color: #ff0000;
 }
 
@@ -70,23 +70,23 @@ p {
     margin-bottom: 16px;
 }
 
-.excusa{
+.excusa {
     background-color: #f4f4f4;
     padding: 20px;
     margin-bottom: 16px;
 }
 
-.excusa h3{
+.excusa h3 {
     color: #244F76;
     margin-top: 0;
 }
 
-#estado{
+#estado {
     background-color: #132A46;
     color: ghostwhite;
 }
 
-#estado h2{
+#estado h2 {
     color: ghostwhite;
 }
 
@@ -113,11 +113,12 @@ footer p {
     font-weight: 700;
     margin: 0;
 }
+
 .form-excusa .campo {
     margin-bottom: 1.25rem;
 }
 
-.form-excusa .campo > label,
+.form-excusa .campo>label,
 .form-excusa legend {
     display: block;
     margin-bottom: .35rem;
@@ -149,4 +150,76 @@ footer p {
     font: inherit;
     font-weight: bold;
     cursor: pointer;
+}
+
+.cabecera-expediente {
+    background-image: linear-gradient(#132A4666, #132A4666),
+        url("img/fondo-expediente.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.foto-caso img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.expedientes #caso-ordenador:not(:target),
+.expedientes:has(#caso-ordenador:target) #caso-entrega {
+    display: none;
+}
+
+.expedientes .evidencia {
+    max-width: 30rem;
+    margin: 1rem auto 0;
+}
+
+.expedientes .evidencia img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.cabecera-expediente {
+    position: relative;
+    padding-top: 4rem;
+}
+
+.sello-expediente {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    padding: .4rem .75rem;
+    background-color: #F6D5B8;
+    color: #132A46;
+    font-weight: bold;
+}
+
+.descripcion-caso {
+    overflow: auto;
+}
+
+.expedientes .foto-caso {
+    float: left;
+    width: 15rem;
+    max-width: 100%;
+    margin: 0 1rem .75rem 0;
+}
+
+.detalles-caso {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+@media (max-width: 40rem) {
+    .expedientes .foto-caso {
+        float: none;
+        margin: 0 0 1rem;
+    }
+
+    .detalles-caso {
+        grid-template-columns: 1fr;
+    }
 }

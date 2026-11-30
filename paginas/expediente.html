@@ -1,30 +1,92 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Expediente 01 · Excusómetro</title>
+    <title>Expediente de excusas · Excusómetro</title>
     <link rel="stylesheet" href="../estilos.css">
 </head>
+
 <body>
     <header class="cabecera-expediente">
-        <h1>Yo juraría que lo había subido</h1>
-        <p>Expediente 01</p>
+        <span class="sello-expediente">En revisión</span>
+        <h1>Expediente de excusas</h1>
+        <p>Dos versiones por comprobar</p>
     </header>
 
-    <main>
-        <section class="descripcion-caso">
-            <h2>¿Qué pasó?</h2>
-            <p>El alumno había terminado el trabajo y lo había adjuntado.
-               Al revisar la entrega en clase, vio que seguía en borrador.</p>
-        </section>
+    <main class="expedientes">
+        <article id="caso-entrega">
+            <section class="descripcion-caso">
+                <h2>Caso 01 · Yo juraría que lo había subido</h2>
 
-        <section>
-            <h2>¿Cuela la excusa?</h2>
-            <p>A medias. Tenía el trabajo hecho, pero le faltó pulsar «Enviar».</p>
-        </section>
+                <figure class="evidencia foto-caso">
+                    <img src="../img/entrega-borrador.png" alt="Pantalla de una tarea adjunta que sigue en borrador">
+                    <figcaption>La entrega todavía aparecía como borrador.</figcaption>
+                </figure>
+
+                <h3>¿Qué pasó?</h3>
+                <p>El alumno había terminado el trabajo y adjuntado el PDF.
+                    Cuando la profesora revisó la entrega, vio que seguía en borrador.</p>
+            </section>
+
+            <section class="detalles-caso">
+                <div>
+                    <h3>Indicios encontrados</h3>
+                    <ul>
+                        <li>El PDF estaba adjunto.</li>
+                        <li>El estado de la entrega era «Borrador».</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Lo que dijo el alumno</h3>
+                    <p>«Vi el nombre del archivo en la pantalla y pensé que con eso ya estaba entregado.»</p>
+                </div>
+            </section>
+
+            <section>
+                <h3>¿Cuela la excusa?</h3>
+                <p>A medias. El trabajo estaba hecho, pero faltaba pulsar «Enviar».</p>
+            </section>
+        </article>
+
+        <article id="caso-ordenador">
+            <section class="descripcion-caso">
+                <h2>Caso 02 · En mi ordenador sí funcionaba</h2>
+
+                <figure class="evidencia foto-caso">
+                    <img src="../img/ordenador-sin-tocar.png"
+                        alt="Portátil cerrado y cubierto de polvo, con el cargador desconectado">
+                    <figcaption>El portátil estaba cerrado y el cargador, desconectado.</figcaption>
+                </figure>
+
+                <h3>¿Qué pasó?</h3>
+                <p>El alumno aseguró que el trabajo funcionaba en su portátil.
+                    Cuando le pidieron que lo probara, admitió que llevaba días sin abrirlo.</p>
+            </section>
+
+            <section class="detalles-caso">
+                <div>
+                    <h3>Indicios encontrados</h3>
+                    <ul>
+                        <li>El alumno no pudo enseñar la versión final.</li>
+                        <li>Admitió que no había probado el trabajo antes de entregarlo.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Lo que dijo el alumno</h3>
+                    <p>«La última vez que lo abrí funcionaba. Lo que no recuerdo es cuándo fue.»</p>
+                </div>
+            </section>
+
+            <section>
+                <h3>¿Cuela la excusa?</h3>
+                <p>Poco. Se acordaba de una prueba anterior y le faltaba comprobar la versión final.</p>
+            </section>
+        </article>
 
         <p><a href="../index.html#archivo">← Volver al archivo de excusas</a></p>
     </main>
 </body>
+
 </html>
