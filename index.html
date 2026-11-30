@@ -22,6 +22,7 @@
         <a href="#que-hacemos">Qué hacemos?</a>
         <a href="#archivo">Archivo</a>
         <a href="#protocolo">Protocolo</a>
+        <a href="#registro">Cuenta tu excusa</a>
         <a href="#estado">Estado</a>
     </nav>
 
@@ -43,20 +44,22 @@
             <h2>Archivo de excusas</h2>
 
             <p>
-                	Estas son tres excusas que cualquiera podría escuchar un lunes a primera hora.
+                Estas son tres excusas que cualquiera podría escuchar un lunes a primera hora.
             </p>
 
             <article class="excusa">
                 <h3>Yo juraría que lo había subido</h3>
                 <p>El archivo estaba mal enviado </p>
-            </article>
+                <a href="paginas/expediente.html">Ver expediente</a>
+            </article>               
             <article class="excusa">
                 <h3>En mi ordenador sí funcionaba</h3>
                 <p>No ha tocado el ordenador en todo el periodo de entrega</p>
+                <a href="paginas/expediente.html">Ver expediente</a>
             </article>
             <article class="excusa">
                 <h3>Github no me funcionaba</h3>
-                <p>Realmente ni lo ha abierto para intentar entregarlo </p>
+                <p>Realmente ni lo ha abierto para intentar entregarlo </p>                
             </article>
 
             <!-- <ul>
@@ -72,7 +75,8 @@
             <h2>Protocolo de análisis de excusas</h2>
 
             <p>
-                Cuando alguien dice "Profe, puedo explicarlo", le dejamos contar su versión. Luego miramos si la historia encaja.
+                Cuando alguien dice "Profe, puedo explicarlo", le dejamos contar su versión. Luego miramos si la
+                historia encaja.
             </p>
 
             <ol>
@@ -81,6 +85,52 @@
                 <li>Miramos la agenda o buscamos en la mochila, según lo que nos cuente.</li>
                 <li>Si la historia no tiene sentido, le decimos que no cuela.</li>
             </ol>
+        </section>
+        <section id="registro">
+
+            <h2>Cuenta tu excusa</h2>
+            <p>Inventa una excusa de clase y cuéntanos cómo acabó. Usa un alias.</p>
+
+            <form class="form-excusa" action="paginas/recibida.html" method="get">
+                <div class="campo">
+                    <label for="alias">Alias</label>
+                    <input type="text" id="alias" name="alias" minlength="2" maxlength="30" required>
+                </div>
+
+                <div class="campo">
+                    <label for="motivo">¿Qué pasó?</label>
+                    <select id="motivo" name="motivo" required>
+                        <option value="">Elige un motivo</option>
+                        <option value="olvido">Me lo dejé en casa</option>
+                        <option value="fecha">Me equivoqué de día</option>
+                        <option value="otro">Pasó otra cosa</option>
+                    </select>
+                </div>
+
+                <fieldset class="campo">
+                    <legend>¿Alguien vio lo que pasó?</legend>
+                    <label>
+                        <input type="radio" name="testigo" value="si" required> Sí
+                    </label>
+                    <label>
+                        <input type="radio" name="testigo" value="no"> No
+                    </label>
+                </fieldset>
+
+                <div class="campo">
+                    <label for="historia">Cuéntanos tu versión</label>
+                    <textarea id="historia" name="historia" rows="5" minlength="20" maxlength="500" required></textarea>
+                </div>
+
+                <div class="campo">
+                    <label>
+                        <input type="checkbox" name="ficcion" value="si" required>
+                        Confirmo que la historia es inventada.
+                    </label>
+                </div>
+
+                <button type="submit">Enviar mi excusa</button>
+            </form>
         </section>
 
         <section id="estado">
